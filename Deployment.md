@@ -1,5 +1,6 @@
 ### General Deployment
 
+1. Pull the changes from git
 1. Run `composer deploy-prod`
 1. If the database has been reset, or this is a fresh deployment, run `php artisan passport:install`
 
